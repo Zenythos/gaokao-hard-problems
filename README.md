@@ -1,6 +1,6 @@
 # 难题多解解析库 · 高考 / 强基
 
-[![在线阅读](https://img.shields.io/badge/在线阅读-打开网页界面-8b5e34)](https://zhuyao-opendeveloper.github.io/gaokao-hard-problems/)
+[![在线阅读](https://img.shields.io/badge/在线阅读-打开网页界面-8b5e34)](https://zenythos.github.io/gaokao-hard-problems/)
 
 每天 21:00 自动更新一道**有难度、且有多种巧妙做法**的真题，附完整解析、多解法对比、思路建议与变式迁移。
 
@@ -8,7 +8,7 @@
 
 ## 在线阅读
 
-### https://zhuyao-opendeveloper.github.io/gaokao-hard-problems/
+### https://zenythos.github.io/gaokao-hard-problems/
 
 - 左侧按月份分组，支持题目 / 日期 / 学科搜索
 - 正文用 KaTeX 渲染，支持 `$...$`、`$$...$$`、`\(...\)`、`\[...\]` 四种定界符
@@ -38,15 +38,12 @@ index.html                       网页界面
 
 | 日期 | 学科 | 题目 | 亮点 |
 | --- | --- | --- | --- |
-| 2026-12-05 | 物理 | [2025 陕西卷 · 磁控法测比荷与螺旋线](problems/2026-12-05-%E7%89%A9%E7%90%86-%E7%A3%81%E6%8E%A7%E6%B3%95%E6%B5%8B%E6%AF%94%E8%8D%B7%E4%B8%8E%E8%9E%BA%E6%97%8B%E7%BA%BF.md) | 3 种解法：临界几何切线、螺旋运动全程追踪、圆系根轴法 |
-| 2026-12-04 | 数学 | [2026 清华强基 · 椭圆等腰直角三角形唯一性](problems/2026-12-04-%E6%95%B0%E5%AD%A6-%E5%BC%BA%E5%9F%BA-%E6%B8%85%E5%8D%8E%E6%A4%AD%E5%9C%86%E7%AD%89%E8%85%B0%E7%9B%B4%E8%A7%92%E4%B8%89%E8%A7%92%E5%BD%A2.md) | 3 种解法：联立因式分解、参数角方法、函数分析与零点论证 |
-| 2026-12-03 | 化学 | [FeBr₂ 与 Cl₂ 氧化还原多解](problems/2026-12-03-%E5%8C%96%E5%AD%A6-FeBr2%E4%B8%8ECl2%E6%B0%A7%E5%8C%96%E8%BF%98%E5%8E%9F%E5%A4%9A%E8%A7%A3.md) | 3 种解法：电子守恒、电荷守恒+原子守恒、方程式逆向配平 |
 | 2026-12-02 | 物理 | 2024 湖北卷 · 电磁感应双杆模型 | 双杆切割磁感线，动量+能量+电路三线并进 |
 | 2026-12-01 | 数学 | [2025 全国一卷第 19 题 · 五倍角压轴](problems/2026-12-01-%E6%95%B0%E5%AD%A6-2025%E5%85%A8%E5%9B%BD%E4%B8%80%E5%8D%B719%E9%A2%98.md) | 8 种解法：和差化积、图像比较、最值定理、五倍角换元、均值不等式配凑、琴生不等式、反证法、抽屉原理 |
 
 ## 相关仓库
 
-- [`gaokao-problem-candidates`](https://github.com/zhuyao-opendeveloper/gaokao-problem-candidates)（私有）：待选题库，存放还没解析的原始素材。`selected/` 里的题目会被优先采用。
+- [`gaokao-problem-candidates`](https://github.com/Zenythos/gaokao-problem-candidates)（私有）：待选题库，存放还没解析的原始素材。`selected/` 里的题目会被优先采用。
 
 ## 说明
 
